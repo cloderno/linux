@@ -7,3 +7,7 @@ On traditional BIOS/MBR systems, the boot loader resides in the boot sector. On 
 	DAS U-Boot - commonly used for embedded systems and appliances
 
 ![[Pasted image 20261210142035.png]]
+
+Grub also can provide a Graphical User Interface. You can select another kernel version, or boot another operating system.
+
+![[Pasted image 20261210143752.png|504]]

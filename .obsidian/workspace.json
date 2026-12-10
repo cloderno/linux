@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "linux/startup/03 - Master Boot Record (MBR).md",
+                "file": "linux/boot process/03 - Master Boot Record (MBR).md",
                 "mode": "source",
                 "source": false
               },
@@ -115,7 +115,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "linux/startup/03 - Master Boot Record (MBR).md",
+                "file": "linux/boot process/03 - Master Boot Record (MBR).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -134,7 +134,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "linux/startup/03 - Master Boot Record (MBR).md",
+                "file": "linux/boot process/03 - Master Boot Record (MBR).md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -177,7 +177,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "linux/startup/03 - Master Boot Record (MBR).md",
+                "file": "linux/boot process/03 - Master Boot Record (MBR).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -204,15 +204,17 @@
       "bases:Create new base": false
     }
   },
-  "active": "a95dd4772b3f7e18",
+  "active": "dfb9e0c0cb0b9f1d",
   "lastOpenFiles": [
+    "linux/kernel, init and services",
+    "Pasted image 20261210143752.png",
     "Pasted image 20261210142035.png",
     "Pasted image 20261210142029.png",
-    "linux/startup/02 - BIOS.md",
-    "linux/startup/03 - Master Boot Record (MBR).md",
-    "linux/startup/00 - PC Loading Process.md",
-    "linux/startup",
-    "linux/startup/01 - Starting Components.md",
+    "linux/boot process/02 - BIOS.md",
+    "linux/boot process/03 - Master Boot Record (MBR).md",
+    "linux/boot process/00 - PC Loading Process.md",
+    "linux/boot process",
+    "linux/boot process/01 - Starting Components.md",
     "questions/linux.md",
     "questions",
     "Welcome.md",
