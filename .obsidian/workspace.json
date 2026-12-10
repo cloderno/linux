@@ -8,35 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "a0369a402cc97b36",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Welcome.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Welcome"
-            }
-          },
-          {
             "id": "a95dd4772b3f7e18",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "linux/01 - Starting Components.md",
+                "file": "linux/startup/03 - Master Boot Record (MBR).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01 - Starting Components"
+              "title": "03 - Master Boot Record (MBR)"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       },
       {
         "id": "b54d5118b2ac6c35",
@@ -130,7 +115,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "linux/01 - Starting Components.md",
+                "file": "linux/startup/03 - Master Boot Record (MBR).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -149,7 +134,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "linux/01 - Starting Components.md",
+                "file": "linux/startup/03 - Master Boot Record (MBR).md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -192,7 +177,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "linux/01 - Starting Components.md",
+                "file": "linux/startup/03 - Master Boot Record (MBR).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -221,12 +206,19 @@
   },
   "active": "a95dd4772b3f7e18",
   "lastOpenFiles": [
-    "Pasted image 20261210132214.png",
-    "linux/00 - PC Loading Process.md",
-    "linux/01 - Starting Components.md",
-    "Pasted image 20261210132134.png",
+    "Pasted image 20261210142035.png",
+    "Pasted image 20261210142029.png",
+    "linux/startup/02 - BIOS.md",
+    "linux/startup/03 - Master Boot Record (MBR).md",
+    "linux/startup/00 - PC Loading Process.md",
+    "linux/startup",
+    "linux/startup/01 - Starting Components.md",
+    "questions/linux.md",
+    "questions",
+    "Welcome.md",
     "Untitled.md",
-    "linux",
-    "Welcome.md"
+    "Pasted image 20261210132214.png",
+    "Pasted image 20261210132134.png",
+    "linux"
   ]
 }
